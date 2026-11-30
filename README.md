@@ -32,6 +32,8 @@ This repo tracks private audits conducted with different audit firms.
 | October 5th 2026 - October 7th 2026 |      WhatTheHook     |                                                     Private                                               |
 | October 20th 2026 - October 26th 2026 |      Spark     |                                                     Private                                               |
 | October 27th 2026 - November 1st 2026 |      Spectra     |                                                     Private                                               |
+| November 16th 2026 - November 28th 2026 |      TokenLogic     |                                                     Private                                               |
+
 
 
 
